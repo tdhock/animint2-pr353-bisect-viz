@@ -550,6 +550,6 @@ viz <- animint(
 viz
 
 if(FALSE){
-  animint2pages(viz, "2026-11-18-animint2-pr353", chromote_sleep_seconds=3)
+  animint2pages(viz, "2026-12-02-animint2-pr353", chromote_sleep_seconds=3)
   animint2::update_gallery("~/R/gallery-atime")
 }
